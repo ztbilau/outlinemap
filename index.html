@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12324a">
+<title>Vaktérkép</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="menu"></main>
+<section id="game" hidden>
+  <header><button id="quit" aria-label="Kilépés">✕</button><div id="q"></div><div id="progress"></div></header>
+  <div id="mapwrap"><canvas id="map"></canvas>
+    <div id="zoom"><button data-z="1.6" aria-label="Nagyítás">+</button><button data-z="0.625" aria-label="Kicsinyítés">−</button><button data-z="0" aria-label="Teljes nézet">⤢</button></div>
+  </div>
+  <footer><div id="fb">Koppints a térképre!</div><button id="ok" class="primary" disabled>Tipp leadása</button></footer>
+</section>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
